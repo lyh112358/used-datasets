@@ -2,7 +2,7 @@
 
 Paper: *Frozen Warning Ratio: Quota Stability and Window Timing for Cross-Semester Academic Early Warning* (Yinghe Li, Juan Chen, Haiyang Jia; LNCS 12-page manuscript, 2026-11-25).
 
-This folder is the data half of the paper's public release. The experiment code and the result tables are in [`frozen-warning-ratio-code`](https://github.com/lyh112358/frozen-warning-ratio-code); the manuscript is in [`frozen-warning-ratio-protocol`](https://github.com/lyh112358/frozen-warning-ratio-protocol).
+This folder is the data half of the paper's public release. The experiment code and the result tables are in [`frozen-warning-ratio-code`](https://github.com/lyh112358/frozen-warning-ratio-code); the manuscript is in the same repository ([`paper/FWR.pdf`](https://github.com/lyh112358/frozen-warning-ratio-code/blob/main/paper/FWR.pdf)).
 
 Two tables per (horizon `T`, cohort) cell: `T` = number of equal-length time stages the semester is cut into (`T = 2 … 5`), the features are the cumulative stage features up to stage `T / T` (all stages). Every file carries `SID` (row key), the feature columns and `grade_label` (1 = failed the course).
 

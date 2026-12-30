@@ -34,7 +34,7 @@ The code and result tables of this paper are in `ksem2026-kinematic-risk-ensembl
 - `frozen-warning-ratio/private` — institutional effect tables, T=2–5, 2020–2025 (24 files). Training years 2020–2023 have had columns with no finite value removed. Widths are 116, 232, 389, 581.
 - `frozen-warning-ratio/oulad` — pooled OULAD, presentations 2013B, 2013J, 2014B, 2014J (16 files). Widths are 115, 231, 376, 548.
 
-`frozen-warning-ratio/02_data_pipeline/` holds the data-processing code (stage partition, stage features, effect tables, and `make_release_tables.py`, which rebuilds these 40 files from the effect tables) and `frozen-warning-ratio/README.md` documents the columns. The experiment code is in `frozen-warning-ratio-code`; the manuscript is in `frozen-warning-ratio-protocol`.
+`frozen-warning-ratio/02_data_pipeline/` holds the data-processing code (stage partition, stage features, effect tables, and `make_release_tables.py`, which rebuilds these 40 files from the effect tables) and `frozen-warning-ratio/README.md` documents the columns. The experiment code, the result tables and the manuscript are in `frozen-warning-ratio-code`.
 
 ## `bga/` — read by the BGA manuscript
 
@@ -79,6 +79,5 @@ cmd /c copy /b studentVle.csv.part00+studentVle.csv.part01+studentVle.csv.part02
 
 - `ksem2026-kinematic-risk-ensemble` — public implementation and result tables of the KSEM 2026 paper.
 - `frozen-warning-ratio-data` — dedicated T=2–5 modeling tables for the frozen warning-ratio study.
-- `frozen-warning-ratio-protocol` — public manuscript of the frozen warning-ratio study.
-- `frozen-warning-ratio-code` — experiment code and result tables of the frozen warning-ratio study.
+- `frozen-warning-ratio-code` — code, result tables and manuscript of the frozen warning-ratio study.
 - `bga-certified-quota-optimization` — code, result tables and manuscript of the BGA paper.
