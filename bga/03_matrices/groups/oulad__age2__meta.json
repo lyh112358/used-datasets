@@ -1,0 +1,29 @@
+{
+  "dataset": "oulad",
+  "group": "age2",
+  "label": "age split",
+  "stats": {
+    "n_groups": 2,
+    "val_pos_total": 1833,
+    "test_pos_total": 1977,
+    "min_val_pos": 441,
+    "valid_groups": [
+      "0-35",
+      "35+"
+    ],
+    "test_only_groups": [],
+    "val_only_groups": [],
+    "val_pos": {
+      "0-35": 1392,
+      "35+": 441
+    },
+    "test_pos": {
+      "0-35": 1432,
+      "35+": 545
+    }
+  },
+  "val_len": 5191,
+  "test_len": 7434,
+  "val_y_sha": "9f777df5b9e5417ce9d4c0487bcc31b08697323e848f19e1fb49c7e7148002af",
+  "test_y_sha": "67307943f895b64cbe4117769c33439a88f08c65f115bd94730a4000d6a59df0"
+}

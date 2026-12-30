@@ -1,0 +1,29 @@
+{
+  "dataset": "oulad_withdraw",
+  "group": "disability",
+  "label": "disability",
+  "stats": {
+    "n_groups": 2,
+    "val_pos_total": 605,
+    "test_pos_total": 643,
+    "min_val_pos": 83,
+    "valid_groups": [
+      "N",
+      "Y"
+    ],
+    "test_only_groups": [],
+    "val_only_groups": [],
+    "val_pos": {
+      "N": 522,
+      "Y": 83
+    },
+    "test_pos": {
+      "N": 570,
+      "Y": 73
+    }
+  },
+  "val_len": 5796,
+  "test_len": 8077,
+  "val_y_sha": "09fc96370c2f1b4b624f29c73abbca7d7867698219263b4dcc9ac117bb6619c3",
+  "test_y_sha": "c4a21c181112447240afe4cfe4064b0376426eae2917e3ec02e18180f0e8ec70"
+}

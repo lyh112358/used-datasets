@@ -1,0 +1,44 @@
+{
+  "dataset": "oulad_withdraw",
+  "group": "code_module",
+  "label": "OULAD real course",
+  "stats": {
+    "n_groups": 6,
+    "val_pos_total": 605,
+    "test_pos_total": 643,
+    "min_val_pos": 37,
+    "valid_groups": [
+      "BBB",
+      "CCC",
+      "DDD",
+      "EEE",
+      "FFF",
+      "GGG"
+    ],
+    "test_only_groups": [
+      "AAA"
+    ],
+    "val_only_groups": [],
+    "val_pos": {
+      "BBB": 68,
+      "CCC": 181,
+      "DDD": 152,
+      "EEE": 37,
+      "FFF": 126,
+      "GGG": 41
+    },
+    "test_pos": {
+      "AAA": 29,
+      "BBB": 112,
+      "CCC": 196,
+      "DDD": 134,
+      "EEE": 46,
+      "FFF": 102,
+      "GGG": 24
+    }
+  },
+  "val_len": 5796,
+  "test_len": 8077,
+  "val_y_sha": "09fc96370c2f1b4b624f29c73abbca7d7867698219263b4dcc9ac117bb6619c3",
+  "test_y_sha": "c4a21c181112447240afe4cfe4064b0376426eae2917e3ec02e18180f0e8ec70"
+}

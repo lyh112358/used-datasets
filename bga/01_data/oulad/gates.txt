@@ -1,0 +1,6 @@
+studentInfo 32593 unique_student 28785
+labels {'Pass': 12361, 'Withdrawn': 10156, 'Fail': 7052, 'Distinction': 3024}
+registration 32593
+assessment_rows 173912 exam_rows 4959 unmatched_type 0
+presentations ['2013B', '2013J', '2014B', '2014J']
+OVERALL PASS

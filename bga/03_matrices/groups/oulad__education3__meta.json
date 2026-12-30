@@ -1,0 +1,32 @@
+{
+  "dataset": "oulad",
+  "group": "education3",
+  "label": "education 3 bins",
+  "stats": {
+    "n_groups": 3,
+    "val_pos_total": 1833,
+    "test_pos_total": 1977,
+    "min_val_pos": 206,
+    "valid_groups": [
+      "A-level",
+      "Higher",
+      "Lower/None"
+    ],
+    "test_only_groups": [],
+    "val_only_groups": [],
+    "val_pos": {
+      "A-level": 722,
+      "Higher": 206,
+      "Lower/None": 905
+    },
+    "test_pos": {
+      "A-level": 798,
+      "Higher": 262,
+      "Lower/None": 917
+    }
+  },
+  "val_len": 5191,
+  "test_len": 7434,
+  "val_y_sha": "9f777df5b9e5417ce9d4c0487bcc31b08697323e848f19e1fb49c7e7148002af",
+  "test_y_sha": "67307943f895b64cbe4117769c33439a88f08c65f115bd94730a4000d6a59df0"
+}

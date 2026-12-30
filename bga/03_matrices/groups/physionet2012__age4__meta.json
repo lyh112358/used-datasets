@@ -1,0 +1,35 @@
+{
+  "dataset": "physionet2012",
+  "group": "age4",
+  "label": "age 4 bins",
+  "stats": {
+    "n_groups": 4,
+    "val_pos_total": 203,
+    "test_pos_total": 568,
+    "min_val_pos": 28,
+    "valid_groups": [
+      "51-65",
+      "66-80",
+      "<=50",
+      ">80"
+    ],
+    "test_only_groups": [],
+    "val_only_groups": [],
+    "val_pos": {
+      "51-65": 34,
+      "66-80": 73,
+      "<=50": 28,
+      ">80": 68
+    },
+    "test_pos": {
+      "51-65": 108,
+      "66-80": 201,
+      "<=50": 74,
+      ">80": 185
+    }
+  },
+  "val_len": 1604,
+  "test_len": 4000,
+  "val_y_sha": "9d8dc31c3c253841aee1aad731c8155e502d12ab69567e0bd2e8fa246f5ecf39",
+  "test_y_sha": "55fce367a07eca32e6f0b4a70de389dbfcaa10155a9e1fdc74e2f9b7a647166f"
+}

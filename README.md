@@ -7,9 +7,10 @@ Public download of the tables that were actually read by the released papers in 
 | Study | Folder | Paper |
 |---|---|---|
 | Kinematics-inspired early warning (KSEM 2026) | `ksem2026/` | *Kinematics-Inspired Behavioral Dynamics and Risk-Constrained Ensemble Learning for Student Performance Prediction in Blended Environments* (KSEM 2026, LNAI 16631, pp. 381–391) |
-| Frozen warning-ratio protocol | `frozen-warning-ratio/` | *A Frozen Warning-Ratio Protocol for Cross-Semester Academic Risk Prediction* |
+| Frozen warning ratio (manuscript 2026-11-25) | `frozen-warning-ratio/` | *Frozen Warning Ratio: Quota Stability and Window Timing for Cross-Semester Academic Early Warning* |
+| BGA — certified quota optimization (manuscript 2026-11-25) | `bga/` | *BGA: Certified Discrete Quota Optimization for Capacity-Constrained Fair Early Warning* |
 
-Tables for manuscripts still in preparation are **not** included. They will be released together with their papers.
+Only data read by a published paper or a finalized manuscript is included; work not reflected in a paper is not.
 
 ## `ksem2026/` — read by the KSEM 2026 paper
 
@@ -33,8 +34,15 @@ The code and result tables of this paper are in `ksem2026-kinematic-risk-ensembl
 - `frozen-warning-ratio/private` — institutional effect tables, T=2–5, 2020–2025 (24 files). Training years 2020–2023 have had columns with no finite value removed. Widths are 116, 232, 389, 581.
 - `frozen-warning-ratio/oulad` — pooled OULAD, presentations 2013B, 2013J, 2014B, 2014J (16 files). Widths are 115, 231, 376, 548.
 
-Its dedicated T=2–5 release is at `frozen-warning-ratio-data`.
+`frozen-warning-ratio/02_data_pipeline/` holds the data-processing code (stage partition, stage features, effect tables, and `make_release_tables.py`, which rebuilds these 40 files from the effect tables) and `frozen-warning-ratio/README.md` documents the columns. The experiment code is in `frozen-warning-ratio-code`; the manuscript is in `frozen-warning-ratio-protocol`.
 
+## `bga/` — read by the BGA manuscript
+
+- `bga/01_data/` — processed source tables for OULAD (`oulad/`, without the 453 MB raw `studentVle.csv`) and PhysioNet/CinC 2012 (`physionet2012/`)
+- `bga/02_data_pipeline/` — the processing scripts (`process_oulad.py`, `process_physionet2012.py`, ...)
+- `bga/03_matrices/` — the model-ready matrices the experiments read: `cache/` (fit, val), `sealed/` (test, labels), `folds/`, and `groups/` (the cohort labels of the 11 released cohorts: OULAD Fail × 4, OULAD Withdraw × 4, PhysioNet 2012 × 3)
+
+The split sizes and test-positive counts equal Table 1 of the manuscript. The PhysioNet/CinC 2019 (Sepsis) cohort is not redistributed. Details: `bga/README.md`.
 ## Splits used with the protocol study tables
 
 Institutional effect tables: train 2020–2023 (3,633 students, 140 fails), freeze the warning ratio on 2024 (871 students, 85 fails), test once on 2025 (910 students, 93 fails).
@@ -72,3 +80,5 @@ cmd /c copy /b studentVle.csv.part00+studentVle.csv.part01+studentVle.csv.part02
 - `ksem2026-kinematic-risk-ensemble` — public implementation and result tables of the KSEM 2026 paper.
 - `frozen-warning-ratio-data` — dedicated T=2–5 modeling tables for the frozen warning-ratio study.
 - `frozen-warning-ratio-protocol` — public manuscript of the frozen warning-ratio study.
+- `frozen-warning-ratio-code` — experiment code and result tables of the frozen warning-ratio study.
+- `bga-certified-quota-optimization` — code, result tables and manuscript of the BGA paper.

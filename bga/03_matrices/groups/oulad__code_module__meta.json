@@ -1,0 +1,44 @@
+{
+  "dataset": "oulad",
+  "group": "code_module",
+  "label": "OULAD real course",
+  "stats": {
+    "n_groups": 6,
+    "val_pos_total": 1833,
+    "test_pos_total": 1977,
+    "min_val_pos": 164,
+    "valid_groups": [
+      "BBB",
+      "CCC",
+      "DDD",
+      "EEE",
+      "FFF",
+      "GGG"
+    ],
+    "test_only_groups": [
+      "AAA"
+    ],
+    "val_only_groups": [],
+    "val_pos": {
+      "BBB": 396,
+      "CCC": 375,
+      "DDD": 259,
+      "EEE": 164,
+      "FFF": 384,
+      "GGG": 255
+    },
+    "test_pos": {
+      "AAA": 46,
+      "BBB": 391,
+      "CCC": 406,
+      "DDD": 364,
+      "EEE": 198,
+      "FFF": 393,
+      "GGG": 179
+    }
+  },
+  "val_len": 5191,
+  "test_len": 7434,
+  "val_y_sha": "9f777df5b9e5417ce9d4c0487bcc31b08697323e848f19e1fb49c7e7148002af",
+  "test_y_sha": "67307943f895b64cbe4117769c33439a88f08c65f115bd94730a4000d6a59df0"
+}

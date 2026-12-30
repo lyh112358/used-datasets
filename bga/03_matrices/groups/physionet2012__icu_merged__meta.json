@@ -1,0 +1,32 @@
+{
+  "dataset": "physionet2012",
+  "group": "icu_merged",
+  "label": "ICUType 1-2/3/4",
+  "stats": {
+    "n_groups": 3,
+    "val_pos_total": 203,
+    "test_pos_total": 568,
+    "min_val_pos": 50,
+    "valid_groups": [
+      "1-2",
+      "3",
+      "4"
+    ],
+    "test_only_groups": [],
+    "val_only_groups": [],
+    "val_pos": {
+      "1-2": 50,
+      "3": 103,
+      "4": 50
+    },
+    "test_pos": {
+      "1-2": 106,
+      "3": 286,
+      "4": 176
+    }
+  },
+  "val_len": 1604,
+  "test_len": 4000,
+  "val_y_sha": "9d8dc31c3c253841aee1aad731c8155e502d12ab69567e0bd2e8fa246f5ecf39",
+  "test_y_sha": "55fce367a07eca32e6f0b4a70de389dbfcaa10155a9e1fdc74e2f9b7a647166f"
+}
